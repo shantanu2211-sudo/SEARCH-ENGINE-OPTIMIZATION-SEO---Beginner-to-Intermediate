@@ -149,7 +149,7 @@ If you found these notes helpful for learning or interview prep:
 **Shantanu Morgaonkar**
 
 <p>
-  <a href="https://shantanumorgaonkar.online">
+  <a href="https://shantanumorgaonkar.onslate.in/">
     <img src="https://img.shields.io/badge/Portfolio-shantanumorgaonkar.online-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/shantanu2211-sudo">
